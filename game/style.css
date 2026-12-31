@@ -1,0 +1,32 @@
+/* Aurora Sheet — page shell. The game itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #050b1d;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(1100px 480px at 18% -10%, rgba(45, 212, 191, 0.20), transparent 60%),
+    radial-gradient(900px 520px at 86% -16%, rgba(129, 140, 248, 0.22), transparent 62%),
+    linear-gradient(180deg, #07122e 0%, #050b1d 70%);
+  padding: 12px;
+}
+#game {
+  width: min(1280px, 100%);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(148, 197, 255, 0.18);
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback { color: #dbeafe; text-align: center; }
